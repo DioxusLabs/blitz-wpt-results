@@ -1419,5 +1419,6 @@
 {"date":"2026-11-27T02:40:13Z","wpt_revision":"d87507ffa","product_revision":"5ebeb96fcd46a783a928498ba6f0dc9edfb4ebc5","commit_message":"Add element resize observer support and Dioxus Native `onresize` (#1746)"},
 {"date":"2026-11-27T03:04:09Z","wpt_revision":"d87507ffa","product_revision":"1ad8c7cf884482e3dd9611ce58af03db22578301","commit_message":"Make blitz-dom's thread_local dependency optional"},
 {"date":"2026-11-27T03:51:38Z","wpt_revision":"d87507ffa","product_revision":"9e934964a10dc9ad41f12f1575248586637b746e","commit_message":"Sync Native pointer capture with Dioxus (#1795)"},
-{"date":"2026-11-27T04:02:28Z","wpt_revision":"d87507ffa","product_revision":"c3b584e2f976271684da45fe20cebcae58ae0da3","commit_message":"Use UA stylesheet cursors for buttons and links (#1796)"}
+{"date":"2026-11-27T04:02:28Z","wpt_revision":"d87507ffa","product_revision":"c3b584e2f976271684da45fe20cebcae58ae0da3","commit_message":"Use UA stylesheet cursors for buttons and links (#1796)"},
+{"date":"2026-11-30T12:31:13Z","wpt_revision":"d87507ffa","product_revision":"38eb28cd73d686c924d7250e8716db709d26ac26","commit_message":"Remove unused workspace dependencies (#1825)"}
 ]}
