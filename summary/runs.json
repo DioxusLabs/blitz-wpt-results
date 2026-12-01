@@ -1423,5 +1423,7 @@
 {"date":"2026-11-30T12:31:13Z","wpt_revision":"d87507ffa","product_revision":"38eb28cd73d686c924d7250e8716db709d26ac26","commit_message":"Remove unused workspace dependencies (#1825)"},
 {"date":"2026-11-30T12:34:25Z","wpt_revision":"705f393a6","product_revision":"80a843780b83862be28751bfe5c0c062440bfe92","commit_message":"Bump WPT pin to 705f393a (wpt master 2026-11-30) (#1823)"},
 {"date":"2026-12-01T11:10:23Z","wpt_revision":"705f393a6","product_revision":"e4cd5234512b8937e51f629ca8a240135ee276ee","commit_message":"Bump Taffy to 0.16.1 (percentage-size definiteness fixes) (#1824)"},
-{"date":"2026-12-01T11:38:11Z","wpt_revision":"705f393a6","product_revision":"90656b719978898e22e238e546690611a25c330a","commit_message":"Upgrade Stylo to 0.25 (#1830)"}
+{"date":"2026-12-01T11:38:11Z","wpt_revision":"705f393a6","product_revision":"90656b719978898e22e238e546690611a25c330a","commit_message":"Upgrade Stylo to 0.25 (#1830)"},
+{"date":"2026-12-01T11:49:53Z","wpt_revision":"705f393a6","product_revision":"051ea7cedcd3e4060f09c36f8142732d89e2685c","commit_message":"Keep animation-fill-mode: forwards values across restyles (#1817)"},
+{"date":"2026-12-01T16:25:14Z","wpt_revision":"705f393a6","product_revision":"713a982dcbb0f3991821d101431a46245a6183f0","commit_message":"Focus the nearest focusable ancestor on pointerdown (#1213)"}
 ]}
