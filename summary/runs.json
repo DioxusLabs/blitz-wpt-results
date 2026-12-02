@@ -1429,5 +1429,6 @@
 {"date":"2026-12-02T10:21:40Z","wpt_revision":"705f393a6","product_revision":"aae6e816f8d5acca1d7e0c75982b13c6cd744d8e","commit_message":"fixed position: tell the root element apart from the viewport (#1224)"},
 {"date":"2026-12-02T10:35:59Z","wpt_revision":"705f393a6","product_revision":"b500a41d820681112952923e61c318ded17cdc32","commit_message":"Use Stylo position checks outside layout (#1836)"},
 {"date":"2026-12-02T10:54:01Z","wpt_revision":"705f393a6","product_revision":"f10e79dfe85fe638377017b120648f738a029380","commit_message":"Use Stylo display checks outside layout (#1837)"},
-{"date":"2026-12-02T11:47:57Z","wpt_revision":"705f393a6","product_revision":"7ecfd937e8ccfa33a89c0975793a925ea44e3679","commit_message":"Make Stylo selector flags atomic (#1838)"}
+{"date":"2026-12-02T11:47:57Z","wpt_revision":"705f393a6","product_revision":"7ecfd937e8ccfa33a89c0975793a925ea44e3679","commit_message":"Make Stylo selector flags atomic (#1838)"},
+{"date":"2026-12-02T14:16:04Z","wpt_revision":"705f393a6","product_revision":"fec1c352402aa32aec3cf7901475f3fd1c237202","commit_message":"native: add use_color_scheme and set_color_scheme (#1840)"}
 ]}
