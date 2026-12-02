@@ -1427,5 +1427,6 @@
 {"date":"2026-12-01T11:49:53Z","wpt_revision":"705f393a6","product_revision":"051ea7cedcd3e4060f09c36f8142732d89e2685c","commit_message":"Keep animation-fill-mode: forwards values across restyles (#1817)"},
 {"date":"2026-12-01T16:25:14Z","wpt_revision":"705f393a6","product_revision":"713a982dcbb0f3991821d101431a46245a6183f0","commit_message":"Focus the nearest focusable ancestor on pointerdown (#1213)"},
 {"date":"2026-12-02T10:21:40Z","wpt_revision":"705f393a6","product_revision":"aae6e816f8d5acca1d7e0c75982b13c6cd744d8e","commit_message":"fixed position: tell the root element apart from the viewport (#1224)"},
-{"date":"2026-12-02T10:35:59Z","wpt_revision":"705f393a6","product_revision":"b500a41d820681112952923e61c318ded17cdc32","commit_message":"Use Stylo position checks outside layout (#1836)"}
+{"date":"2026-12-02T10:35:59Z","wpt_revision":"705f393a6","product_revision":"b500a41d820681112952923e61c318ded17cdc32","commit_message":"Use Stylo position checks outside layout (#1836)"},
+{"date":"2026-12-02T10:54:01Z","wpt_revision":"705f393a6","product_revision":"f10e79dfe85fe638377017b120648f738a029380","commit_message":"Use Stylo display checks outside layout (#1837)"}
 ]}
