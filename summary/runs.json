@@ -1433,5 +1433,6 @@
 {"date":"2026-12-02T14:16:04Z","wpt_revision":"705f393a6","product_revision":"fec1c352402aa32aec3cf7901475f3fd1c237202","commit_message":"native: add use_color_scheme and set_color_scheme (#1840)"},
 {"date":"2026-12-02T15:05:30Z","wpt_revision":"705f393a6","product_revision":"af350c0af3874104463010c753edde8c402fb2ba","commit_message":"Implement `scrollend` event (programmatic scrolls and flings) (#1841)"},
 {"date":"2026-12-02T22:33:15Z","wpt_revision":"705f393a6","product_revision":"1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3","commit_message":"Upgrade Blitz to Parley 0.14 (#1843)"},
-{"date":"2026-12-03T12:42:18Z","wpt_revision":"705f393a6","product_revision":"cab1823a589db23469e1b3aa705a4771525bbb78","commit_message":"Keep rounded borders when the top or bottom border width is zero (#1849)"}
+{"date":"2026-12-03T12:42:18Z","wpt_revision":"705f393a6","product_revision":"cab1823a589db23469e1b3aa705a4771525bbb78","commit_message":"Keep rounded borders when the top or bottom border width is zero (#1849)"},
+{"date":"2026-12-03T13:34:21Z","wpt_revision":"705f393a6","product_revision":"3efd106ac31df50282bc7158f7b939e2e7ddf652","commit_message":"Switch to Parley `StyleRunBuilder` and record a text offset map. (#1693)"}
 ]}
