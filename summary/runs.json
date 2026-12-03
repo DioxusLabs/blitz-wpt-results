@@ -1435,5 +1435,6 @@
 {"date":"2026-12-02T22:33:15Z","wpt_revision":"705f393a6","product_revision":"1b7ee406b34d7b7c4c6e13bc12e1483cec6b1fd3","commit_message":"Upgrade Blitz to Parley 0.14 (#1843)"},
 {"date":"2026-12-03T12:42:18Z","wpt_revision":"705f393a6","product_revision":"cab1823a589db23469e1b3aa705a4771525bbb78","commit_message":"Keep rounded borders when the top or bottom border width is zero (#1849)"},
 {"date":"2026-12-03T13:34:21Z","wpt_revision":"705f393a6","product_revision":"3efd106ac31df50282bc7158f7b939e2e7ddf652","commit_message":"Switch to Parley `StyleRunBuilder` and record a text offset map. (#1693)"},
-{"date":"2026-12-03T13:45:39Z","wpt_revision":"705f393a6","product_revision":"c6d68f1c1cd6fa13780cb4c19630994dd6b7a6d5","commit_message":"Move text_map and the text transformer into a parley_web crate (#1848)"}
+{"date":"2026-12-03T13:45:39Z","wpt_revision":"705f393a6","product_revision":"c6d68f1c1cd6fa13780cb4c19630994dd6b7a6d5","commit_message":"Move text_map and the text transformer into a parley_web crate (#1848)"},
+{"date":"2026-12-03T14:04:01Z","wpt_revision":"705f393a6","product_revision":"f2edbda176774bbf729075cdf030195f4cbc6b4d","commit_message":"Move Parley-specific text code under text/parley/ (#1850)"}
 ]}
