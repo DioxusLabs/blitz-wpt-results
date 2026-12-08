@@ -1451,5 +1451,6 @@
 {"date":"2026-12-08T13:23:34Z","wpt_revision":"77889c948","product_revision":"ac6480b477e11d938f49277b985f13a131ffa9f6","commit_message":"Don't block rendering on stylesheets whose media doesn't match (#1885)"},
 {"date":"2026-12-08T13:36:53Z","wpt_revision":"77889c948","product_revision":"e62ece869fe8cbc54e2d01266c96b12276e3f1e9","commit_message":"Send the CSS Accept header for stylesheet requests (#1758)"},
 {"date":"2026-12-08T13:38:17Z","wpt_revision":"77889c948","product_revision":"ef71ff872121aea175581aa03ffbdd3ad81cfdef","commit_message":"Add ParserContext helpers in blitz-dom (#1886)"},
-{"date":"2026-12-08T14:06:28Z","wpt_revision":"77889c948","product_revision":"ab73968461157383c0585ed94007fbf545cb0629","commit_message":"Upgrade to AnyRender 0.16 (#1888)"}
+{"date":"2026-12-08T14:06:28Z","wpt_revision":"77889c948","product_revision":"ab73968461157383c0585ed94007fbf545cb0629","commit_message":"Upgrade to AnyRender 0.16 (#1888)"},
+{"date":"2026-12-08T14:24:59Z","wpt_revision":"77889c948","product_revision":"49ca7ba07b8a7378e52205a88c51233b5827c072","commit_message":"Resolve SVG fonts through the document's Fontique FontContext (#1889)"}
 ]}
