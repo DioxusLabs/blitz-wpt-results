@@ -1444,5 +1444,6 @@
 {"date":"2026-12-04T14:20:48Z","wpt_revision":"705f393a6","product_revision":"56fe76f189d1c5b092d82d96f59b77728e5adcce","commit_message":"Require a namespace in `qual_name` helper. Default to `html` ns for elements, empty ns for attributes. (#1862)"},
 {"date":"2026-12-07T11:36:57Z","wpt_revision":"77889c948","product_revision":"e2f9c21ef5f799160a3cc4ca580f130d76777518","commit_message":"Bump WPT pin to 77889c948cf (wpt master 2026-12-07) (#1870)"},
 {"date":"2026-12-07T15:00:23Z","wpt_revision":"77889c948","product_revision":"79bf738435f21fa81517711bab5935ebb2db966a","commit_message":"Use the distance to the corner for circular radial gradients (#1878)"},
-{"date":"2026-12-07T15:26:19Z","wpt_revision":"77889c948","product_revision":"6aa1f6b7a803eaae564507c1c172661e395143c8","commit_message":"Match `:required` and `:optional` on HTML form controls (#1877)"}
+{"date":"2026-12-07T15:26:19Z","wpt_revision":"77889c948","product_revision":"6aa1f6b7a803eaae564507c1c172661e395143c8","commit_message":"Match `:required` and `:optional` on HTML form controls (#1877)"},
+{"date":"2026-12-08T11:13:16Z","wpt_revision":"77889c948","product_revision":"06ee67acdd9507ef2282e97041b75619911f01da","commit_message":"Disable unimplemented scroll-driven-animations Stylo pref (#1880)"}
 ]}
