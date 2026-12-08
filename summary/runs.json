@@ -1449,5 +1449,6 @@
 {"date":"2026-12-08T12:38:10Z","wpt_revision":"77889c948","product_revision":"04d4dc3e293ea2bb7bc3e0dfdf356151cf6a1de9","commit_message":"Paint dotted and dashed CSS outlines (#1876)"},
 {"date":"2026-12-08T13:12:23Z","wpt_revision":"77889c948","product_revision":"25b284fc7a87ab5d492511edf6ca2d850f29a8f6","commit_message":"Honor media attributes on stylesheets (#1752)"},
 {"date":"2026-12-08T13:23:34Z","wpt_revision":"77889c948","product_revision":"ac6480b477e11d938f49277b985f13a131ffa9f6","commit_message":"Don't block rendering on stylesheets whose media doesn't match (#1885)"},
-{"date":"2026-12-08T13:36:53Z","wpt_revision":"77889c948","product_revision":"e62ece869fe8cbc54e2d01266c96b12276e3f1e9","commit_message":"Send the CSS Accept header for stylesheet requests (#1758)"}
+{"date":"2026-12-08T13:36:53Z","wpt_revision":"77889c948","product_revision":"e62ece869fe8cbc54e2d01266c96b12276e3f1e9","commit_message":"Send the CSS Accept header for stylesheet requests (#1758)"},
+{"date":"2026-12-08T13:38:17Z","wpt_revision":"77889c948","product_revision":"ef71ff872121aea175581aa03ffbdd3ad81cfdef","commit_message":"Add ParserContext helpers in blitz-dom (#1886)"}
 ]}
