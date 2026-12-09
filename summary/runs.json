@@ -1459,5 +1459,6 @@
 {"date":"2026-12-09T11:17:19Z","wpt_revision":"77889c948","product_revision":"a08e0a12e25f81c5016d80b4e6dd4902f3ca0814","commit_message":"parley_web: add `InlineBuilderScratch` to reuse allocations (#1895)"},
 {"date":"2026-12-09T11:39:48Z","wpt_revision":"77889c948","product_revision":"3f040e26d4ccf581225fee75c53f833928f62e48","commit_message":"Drive animations from a per-frame time set by the embedder (#1831)"},
 {"date":"2026-12-09T13:04:15Z","wpt_revision":"77889c948","product_revision":"4d51ad05cbc071430e40401cb73f0befc56732a0","commit_message":"Use line-tables-only debug info and unpacked split debuginfo for dev builds (#1896)"},
-{"date":"2026-12-09T13:15:29Z","wpt_revision":"77889c948","product_revision":"967f97fca5bd025726809b8eb47725ef08895ea6","commit_message":"Put Timestamp on UiEvent and DomEvent (#1866)"}
+{"date":"2026-12-09T13:15:29Z","wpt_revision":"77889c948","product_revision":"967f97fca5bd025726809b8eb47725ef08895ea6","commit_message":"Put Timestamp on UiEvent and DomEvent (#1866)"},
+{"date":"2026-12-09T13:40:47Z","wpt_revision":"77889c948","product_revision":"e2d5012268e8c2d69129392919947e9f24fb9bb0","commit_message":"Drive scroll animations, flings and double-click detection from Timestamps (#1867)"}
 ]}
