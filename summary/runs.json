@@ -1454,5 +1454,6 @@
 {"date":"2026-12-08T14:06:28Z","wpt_revision":"77889c948","product_revision":"ab73968461157383c0585ed94007fbf545cb0629","commit_message":"Upgrade to AnyRender 0.16 (#1888)"},
 {"date":"2026-12-08T14:24:59Z","wpt_revision":"77889c948","product_revision":"49ca7ba07b8a7378e52205a88c51233b5827c072","commit_message":"Resolve SVG fonts through the document's Fontique FontContext (#1889)"},
 {"date":"2026-12-08T21:25:00Z","wpt_revision":"77889c948","product_revision":"3b51a5682bc6d951b0a4fc51f52c231cd43a3237","commit_message":"cargo update"},
-{"date":"2026-12-08T21:31:13Z","wpt_revision":"77889c948","product_revision":"32ce1ae930e87a045c46328914cf6c6ec2404196","commit_message":"Upgrade winit to 0.31.0-beta.5"}
+{"date":"2026-12-08T21:31:13Z","wpt_revision":"77889c948","product_revision":"32ce1ae930e87a045c46328914cf6c6ec2404196","commit_message":"Upgrade winit to 0.31.0-beta.5"},
+{"date":"2026-12-09T11:04:33Z","wpt_revision":"77889c948","product_revision":"a766ccdcf26957bde8925306d47092781b5947f6","commit_message":"Add `parley_web::InlineBuilder` use it in Blitz (#1891)"}
 ]}
