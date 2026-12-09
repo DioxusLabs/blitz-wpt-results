@@ -1456,5 +1456,6 @@
 {"date":"2026-12-08T21:25:00Z","wpt_revision":"77889c948","product_revision":"3b51a5682bc6d951b0a4fc51f52c231cd43a3237","commit_message":"cargo update"},
 {"date":"2026-12-08T21:31:13Z","wpt_revision":"77889c948","product_revision":"32ce1ae930e87a045c46328914cf6c6ec2404196","commit_message":"Upgrade winit to 0.31.0-beta.5"},
 {"date":"2026-12-09T11:04:33Z","wpt_revision":"77889c948","product_revision":"a766ccdcf26957bde8925306d47092781b5947f6","commit_message":"Add `parley_web::InlineBuilder` use it in Blitz (#1891)"},
-{"date":"2026-12-09T11:17:19Z","wpt_revision":"77889c948","product_revision":"a08e0a12e25f81c5016d80b4e6dd4902f3ca0814","commit_message":"parley_web: add `InlineBuilderScratch` to reuse allocations (#1895)"}
+{"date":"2026-12-09T11:17:19Z","wpt_revision":"77889c948","product_revision":"a08e0a12e25f81c5016d80b4e6dd4902f3ca0814","commit_message":"parley_web: add `InlineBuilderScratch` to reuse allocations (#1895)"},
+{"date":"2026-12-09T11:39:48Z","wpt_revision":"77889c948","product_revision":"3f040e26d4ccf581225fee75c53f833928f62e48","commit_message":"Drive animations from a per-frame time set by the embedder (#1831)"}
 ]}
