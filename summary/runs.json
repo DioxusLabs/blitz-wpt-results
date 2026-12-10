@@ -1465,5 +1465,6 @@
 {"date":"2026-12-09T14:03:46Z","wpt_revision":"77889c948","product_revision":"4c4abfc6cdaca1ef190e55dd2e7f0795c4e275e8","commit_message":"Fire scrollend when user scroll gestures end (#1842)"},
 {"date":"2026-12-09T14:17:43Z","wpt_revision":"77889c948","product_revision":"19a75703012eea3fc83b7df1ebf58fb3e056c35d","commit_message":"cargo update"},
 {"date":"2026-12-09T14:18:04Z","wpt_revision":"77889c948","product_revision":"ac3527439a639a3663edc5d456d4c335951811fe","commit_message":"Bump version for 0.3.0-beta.7 release"},
-{"date":"2026-12-09T16:55:13Z","wpt_revision":"77889c948","product_revision":"631cf24bb2246fa9fe6066e436f1f4c821bcbc9a","commit_message":"Dispatch auxclick for non-main button clicks (#1899)"}
+{"date":"2026-12-09T16:55:13Z","wpt_revision":"77889c948","product_revision":"631cf24bb2246fa9fe6066e436f1f4c821bcbc9a","commit_message":"Dispatch auxclick for non-main button clicks (#1899)"},
+{"date":"2026-12-10T10:09:20Z","wpt_revision":"77889c948","product_revision":"4e198d919241324d86c6ee9e7ff4ac350120913b","commit_message":"Dispatch keypress events and insert text as their default action (#1900)"}
 ]}
