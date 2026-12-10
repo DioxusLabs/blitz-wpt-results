@@ -1473,5 +1473,6 @@
 {"date":"2026-12-10T12:43:15Z","wpt_revision":"77889c948","product_revision":"faac0cbb1f1aa8ed9b87223199a3c7e1533fa0b8","commit_message":"Shell: Imports from winit-core where possible (#1905)"},
 {"date":"2026-12-10T12:59:37Z","wpt_revision":"77889c948","product_revision":"839271eb2b626cab3e601f680cb15e4481676cd0","commit_message":"Move DataUriNetProvider to blitz-traits behind data-uri feature (#1906)"},
 {"date":"2026-12-10T13:20:06Z","wpt_revision":"77889c948","product_revision":"3c1445fa5176bbe39d62e3b04903a9302b102da8","commit_message":"Gate winit behind optional feature in blitz-shell (#1907)"},
-{"date":"2026-12-10T13:43:39Z","wpt_revision":"77889c948","product_revision":"fdbd1e909c75037ce93ec6db5a82b9c9de054e32","commit_message":"Dispatch a cancelable submit event before submitting forms (#1909)"}
+{"date":"2026-12-10T13:43:39Z","wpt_revision":"77889c948","product_revision":"fdbd1e909c75037ce93ec6db5a82b9c9de054e32","commit_message":"Dispatch a cancelable submit event before submitting forms (#1909)"},
+{"date":"2026-12-10T14:38:42Z","wpt_revision":"77889c948","product_revision":"a97ce56c3f8d2232033c6618fd547278cd8488d2","commit_message":"Implement CSS transform-box support (#1908)"}
 ]}
