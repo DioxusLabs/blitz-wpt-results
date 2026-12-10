@@ -1476,5 +1476,6 @@
 {"date":"2026-12-10T13:43:39Z","wpt_revision":"77889c948","product_revision":"fdbd1e909c75037ce93ec6db5a82b9c9de054e32","commit_message":"Dispatch a cancelable submit event before submitting forms (#1909)"},
 {"date":"2026-12-10T14:38:42Z","wpt_revision":"77889c948","product_revision":"a97ce56c3f8d2232033c6618fd547278cd8488d2","commit_message":"Implement CSS transform-box support (#1908)"},
 {"date":"2026-12-10T15:11:13Z","wpt_revision":"77889c948","product_revision":"32125f8788477a11d0a893e6b930ecdf2239e409","commit_message":"CI: use dioxus-cli 0.8.0-alpha.4 to bundle the browser (#1913)"},
-{"date":"2026-12-10T16:22:59Z","wpt_revision":"77889c948","product_revision":"10fb8577a157a52f9e163da4edc4b06526696536","commit_message":"feat(events): implement DOM change event for checkbox and radio controls (#1914)"}
+{"date":"2026-12-10T16:22:59Z","wpt_revision":"77889c948","product_revision":"10fb8577a157a52f9e163da4edc4b06526696536","commit_message":"feat(events): implement DOM change event for checkbox and radio controls (#1914)"},
+{"date":"2026-12-10T18:15:55Z","wpt_revision":"77889c948","product_revision":"923c5b4d00461fa838e9bf56d250aa866d483323","commit_message":"Send an image Accept header for image requests (#1807)"}
 ]}
