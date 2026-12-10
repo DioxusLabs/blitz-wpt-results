@@ -1480,5 +1480,6 @@
 {"date":"2026-12-10T18:15:55Z","wpt_revision":"77889c948","product_revision":"923c5b4d00461fa838e9bf56d250aa866d483323","commit_message":"Send an image Accept header for image requests (#1807)"},
 {"date":"2026-12-10T19:34:48Z","wpt_revision":"77889c948","product_revision":"486f059ce90790f0e3d2077f0e1fa8487822b275","commit_message":"CI: restore empty ubuntu.sources before apt-get install (#1912)"},
 {"date":"2026-12-10T20:57:53Z","wpt_revision":"77889c948","product_revision":"0d422a5c79a051b6d585faeb165919d0a2e6a762","commit_message":"Add BaseDocument::has_active_animations helper (#1916)"},
-{"date":"2026-12-10T21:08:56Z","wpt_revision":"77889c948","product_revision":"d664445d8336bb620f2de0f037b2e56c4df9f531","commit_message":"Add `BaseDocument::stylist()` getter (#1918)"}
+{"date":"2026-12-10T21:08:56Z","wpt_revision":"77889c948","product_revision":"d664445d8336bb620f2de0f037b2e56c4df9f531","commit_message":"Add `BaseDocument::stylist()` getter (#1918)"},
+{"date":"2026-12-10T22:13:59Z","wpt_revision":"77889c948","product_revision":"0d1c3fbf2a1c736dff96950c8863483086d708cb","commit_message":"Cancel animations on display: none elements and subtrees in the same resolve (#1816)"}
 ]}
