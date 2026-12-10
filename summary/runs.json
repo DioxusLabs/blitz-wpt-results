@@ -1470,5 +1470,6 @@
 {"date":"2026-12-10T10:10:56Z","wpt_revision":"77889c948","product_revision":"d7083a933dc3cc0fa2b8d3dc4d9a9d5375ffd2c1","commit_message":"Forward paste to the focused sub-document (#1901)"},
 {"date":"2026-12-10T12:21:38Z","wpt_revision":"77889c948","product_revision":"e1f6d60238aaeace9ef6c4e0233ffba4fcd0c0de","commit_message":"Implement CSS animation and transition events (#1898)"},
 {"date":"2026-12-10T12:28:41Z","wpt_revision":"77889c948","product_revision":"84f7216a4f97bfb105077e1af745f7858c2b3e46","commit_message":"blitz-html: parse as HTML without sniffing in from_html, add from_markup (#1904)"},
-{"date":"2026-12-10T12:43:15Z","wpt_revision":"77889c948","product_revision":"faac0cbb1f1aa8ed9b87223199a3c7e1533fa0b8","commit_message":"Shell: Imports from winit-core where possible (#1905)"}
+{"date":"2026-12-10T12:43:15Z","wpt_revision":"77889c948","product_revision":"faac0cbb1f1aa8ed9b87223199a3c7e1533fa0b8","commit_message":"Shell: Imports from winit-core where possible (#1905)"},
+{"date":"2026-12-10T12:59:37Z","wpt_revision":"77889c948","product_revision":"839271eb2b626cab3e601f680cb15e4481676cd0","commit_message":"Move DataUriNetProvider to blitz-traits behind data-uri feature (#1906)"}
 ]}
