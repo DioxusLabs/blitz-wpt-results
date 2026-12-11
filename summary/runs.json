@@ -1483,5 +1483,6 @@
 {"date":"2026-12-10T21:08:56Z","wpt_revision":"77889c948","product_revision":"d664445d8336bb620f2de0f037b2e56c4df9f531","commit_message":"Add `BaseDocument::stylist()` getter (#1918)"},
 {"date":"2026-12-10T22:13:59Z","wpt_revision":"77889c948","product_revision":"0d1c3fbf2a1c736dff96950c8863483086d708cb","commit_message":"Cancel animations on display: none elements and subtrees in the same resolve (#1816)"},
 {"date":"2026-12-10T23:58:53Z","wpt_revision":"77889c948","product_revision":"0b16c296e1e64173009381396f24223344f62d95","commit_message":"Emit scroll event when layout clamps scroll offset (#1920)"},
-{"date":"2026-12-11T12:08:34Z","wpt_revision":"77889c948","product_revision":"dd211b384b0c1269a7333d2b95ab7c97c56faf30","commit_message":"fix(blitz-dom): project orthographic Z-preserving scale3d transforms to 2D affine (#1927)"}
+{"date":"2026-12-11T12:08:34Z","wpt_revision":"77889c948","product_revision":"dd211b384b0c1269a7333d2b95ab7c97c56faf30","commit_message":"fix(blitz-dom): project orthographic Z-preserving scale3d transforms to 2D affine (#1927)"},
+{"date":"2026-12-11T12:45:00Z","wpt_revision":"77889c948","product_revision":"4e55c11640e2c79938e262fd32f08c442d161712","commit_message":"fix(blitz-dom): track request_url on ResourceHandler for redirected images (#1930)"}
 ]}
