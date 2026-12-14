@@ -1489,5 +1489,6 @@
 {"date":"2026-12-13T21:17:16Z","wpt_revision":"77889c948","product_revision":"ef40a77397b024dd87e4a42b67fb3e9b03827574","commit_message":"Move the caret to the end of a text input's value when the value changes (#1946)"},
 {"date":"2026-12-13T23:18:00Z","wpt_revision":"c154e12b6","product_revision":"e3900eb135f14b92b77d85119f6a0406022236bc","commit_message":"Bump WPT pin to c154e12b6 (wpt master 2026-12-13) (#1947)"},
 {"date":"2026-12-14T11:13:03Z","wpt_revision":"c154e12b6","product_revision":"e1aa7525ea1af2506db15458a78006e071ea7a4f","commit_message":"Update Blitz to Stylo 0.26 (#1950)"},
-{"date":"2026-12-14T12:03:35Z","wpt_revision":"c154e12b6","product_revision":"f18a7984eeceaa5529911f16cd02ccb07c8bf182","commit_message":"Size <input type=\"number\"> as a text-entry leaf (#1676)"}
+{"date":"2026-12-14T12:03:35Z","wpt_revision":"c154e12b6","product_revision":"f18a7984eeceaa5529911f16cd02ccb07c8bf182","commit_message":"Size <input type=\"number\"> as a text-entry leaf (#1676)"},
+{"date":"2026-12-14T12:34:23Z","wpt_revision":"c154e12b6","product_revision":"f76916aee26e8f542de503edb214958e8fcf4b31","commit_message":"Map the SVG presentation attributes Stylo parses behind svg-properties (#1941)"}
 ]}
