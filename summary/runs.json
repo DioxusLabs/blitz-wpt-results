@@ -1493,5 +1493,6 @@
 {"date":"2026-12-14T12:34:23Z","wpt_revision":"c154e12b6","product_revision":"f76916aee26e8f542de503edb214958e8fcf4b31","commit_message":"Map the SVG presentation attributes Stylo parses behind svg-properties (#1941)"},
 {"date":"2026-12-14T13:36:26Z","wpt_revision":"c154e12b6","product_revision":"5d9919e370162d6438e5f55a06b556d9f69f0455","commit_message":"Honor form overrides on submit inputs and default submit buttons (#1953)"},
 {"date":"2026-12-14T13:41:53Z","wpt_revision":"c154e12b6","product_revision":"8fdf96c9a6186292d15eadeaa22a56c0812cc9e6","commit_message":"Look up literal fragment targets before percent-decoding (#1951)"},
-{"date":"2026-12-14T14:08:41Z","wpt_revision":"c154e12b6","product_revision":"5975c6787a6a2c2ec39b6b3da4d2311e2dd15777","commit_message":"Replace mailto form headers and encode spaces as %20 on GET (#1952)"}
+{"date":"2026-12-14T14:08:41Z","wpt_revision":"c154e12b6","product_revision":"5975c6787a6a2c2ec39b6b3da4d2311e2dd15777","commit_message":"Replace mailto form headers and encode spaces as %20 on GET (#1952)"},
+{"date":"2026-12-14T15:05:23Z","wpt_revision":"c154e12b6","product_revision":"29fd459af3533dd4c9e77d33706e17eb76e5704c","commit_message":"Mask the value of password inputs in parley_web::TextEditor (#1958)"}
 ]}
