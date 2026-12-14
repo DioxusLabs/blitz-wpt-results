@@ -1495,5 +1495,6 @@
 {"date":"2026-12-14T13:41:53Z","wpt_revision":"c154e12b6","product_revision":"8fdf96c9a6186292d15eadeaa22a56c0812cc9e6","commit_message":"Look up literal fragment targets before percent-decoding (#1951)"},
 {"date":"2026-12-14T14:08:41Z","wpt_revision":"c154e12b6","product_revision":"5975c6787a6a2c2ec39b6b3da4d2311e2dd15777","commit_message":"Replace mailto form headers and encode spaces as %20 on GET (#1952)"},
 {"date":"2026-12-14T15:05:23Z","wpt_revision":"c154e12b6","product_revision":"29fd459af3533dd4c9e77d33706e17eb76e5704c","commit_message":"Mask the value of password inputs in parley_web::TextEditor (#1958)"},
-{"date":"2026-12-14T15:41:00Z","wpt_revision":"c154e12b6","product_revision":"32c7fb35abaa69dfae557551fea7dc6972b8b646","commit_message":"Don't clobber persistent inline layout state during measure (ComputeSize) passes (#943)"}
+{"date":"2026-12-14T15:41:00Z","wpt_revision":"c154e12b6","product_revision":"32c7fb35abaa69dfae557551fea7dc6972b8b646","commit_message":"Don't clobber persistent inline layout state during measure (ComputeSize) passes (#943)"},
+{"date":"2026-12-14T15:42:23Z","wpt_revision":"c154e12b6","product_revision":"0dce7258f51b7f617e74dc75d075b22cc7284859","commit_message":"feat(blitz-dom): dispatch change event for text input and textarea on commit (#1917)"}
 ]}
