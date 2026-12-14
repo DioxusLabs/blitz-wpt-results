@@ -1504,5 +1504,6 @@
 {"date":"2026-12-14T18:54:04Z","wpt_revision":"c154e12b6","product_revision":"54074f2dd6850c37479206031cde8a5bfe146ac3","commit_message":"Switch from std::ops::Range to std::range::Range (#1963)"},
 {"date":"2026-12-14T21:44:39Z","wpt_revision":"c154e12b6","product_revision":"c1fa2349b9a5ea801adad9bb3a48a4d56db49320","commit_message":"Add `nsname!` macro for `ExpandedName` in `blitz-dom` (#1968)"},
 {"date":"2026-12-14T22:22:26Z","wpt_revision":"c154e12b6","product_revision":"f57daba7182b98056432437c0cdfafa237b8e869","commit_message":"paint: replace paint_scene scale with visual zoom (#1970)"},
-{"date":"2026-12-14T22:36:43Z","wpt_revision":"c154e12b6","product_revision":"6ccb1d784ca25eac1a4357c9077c0f0483661318","commit_message":"Implement form reset events (#1969)"}
+{"date":"2026-12-14T22:36:43Z","wpt_revision":"c154e12b6","product_revision":"6ccb1d784ca25eac1a4357c9077c0f0483661318","commit_message":"Implement form reset events (#1969)"},
+{"date":"2026-12-14T23:34:34Z","wpt_revision":"c154e12b6","product_revision":"9a1a31f8e97dbbf46aa9ded43dc8fb0c025252e2","commit_message":"Use u64 node IDs in parley_web (#1971)"}
 ]}
