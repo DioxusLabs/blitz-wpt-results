@@ -1502,5 +1502,6 @@
 {"date":"2026-12-14T18:21:58Z","wpt_revision":"c154e12b6","product_revision":"c707c6424210f8e162036fbd705de628af37ae8d","commit_message":"Implement `onselect` event support (#1962)"},
 {"date":"2026-12-14T18:29:42Z","wpt_revision":"c154e12b6","product_revision":"2f6e8c9d6e6029b407b7accde5d6e9ca9ced9e54","commit_message":"Add ViewportResize DOM event (#1961)"},
 {"date":"2026-12-14T18:54:04Z","wpt_revision":"c154e12b6","product_revision":"54074f2dd6850c37479206031cde8a5bfe146ac3","commit_message":"Switch from std::ops::Range to std::range::Range (#1963)"},
-{"date":"2026-12-14T21:44:39Z","wpt_revision":"c154e12b6","product_revision":"c1fa2349b9a5ea801adad9bb3a48a4d56db49320","commit_message":"Add `nsname!` macro for `ExpandedName` in `blitz-dom` (#1968)"}
+{"date":"2026-12-14T21:44:39Z","wpt_revision":"c154e12b6","product_revision":"c1fa2349b9a5ea801adad9bb3a48a4d56db49320","commit_message":"Add `nsname!` macro for `ExpandedName` in `blitz-dom` (#1968)"},
+{"date":"2026-12-14T22:22:26Z","wpt_revision":"c154e12b6","product_revision":"f57daba7182b98056432437c0cdfafa237b8e869","commit_message":"paint: replace paint_scene scale with visual zoom (#1970)"}
 ]}
