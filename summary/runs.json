@@ -1507,5 +1507,6 @@
 {"date":"2026-12-14T22:36:43Z","wpt_revision":"c154e12b6","product_revision":"6ccb1d784ca25eac1a4357c9077c0f0483661318","commit_message":"Implement form reset events (#1969)"},
 {"date":"2026-12-14T23:34:34Z","wpt_revision":"c154e12b6","product_revision":"9a1a31f8e97dbbf46aa9ded43dc8fb0c025252e2","commit_message":"Use u64 node IDs in parley_web (#1971)"},
 {"date":"2026-12-15T01:01:26Z","wpt_revision":"c154e12b6","product_revision":"984c8fff59719c97aea91cd4858ea80d296fdcfe","commit_message":"Extract ViewInputState in blitz-shell (#1972)"},
-{"date":"2026-12-15T14:07:22Z","wpt_revision":"c154e12b6","product_revision":"65c2a5c5acfb8d81b6695cd554633225e2c9cb60","commit_message":"Fire composition events from IME input (#1965)"}
+{"date":"2026-12-15T14:07:22Z","wpt_revision":"c154e12b6","product_revision":"65c2a5c5acfb8d81b6695cd554633225e2c9cb60","commit_message":"Fire composition events from IME input (#1965)"},
+{"date":"2026-12-15T14:50:33Z","wpt_revision":"c154e12b6","product_revision":"0ffca45221b23a11919fc0805185535289ac0b05","commit_message":"Snap layout and border widths to device pixels (#1975)"}
 ]}
