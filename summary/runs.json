@@ -1510,5 +1510,6 @@
 {"date":"2026-12-15T14:07:22Z","wpt_revision":"c154e12b6","product_revision":"65c2a5c5acfb8d81b6695cd554633225e2c9cb60","commit_message":"Fire composition events from IME input (#1965)"},
 {"date":"2026-12-15T14:50:33Z","wpt_revision":"c154e12b6","product_revision":"0ffca45221b23a11919fc0805185535289ac0b05","commit_message":"Snap layout and border widths to device pixels (#1975)"},
 {"date":"2026-12-15T20:37:22Z","wpt_revision":"c154e12b6","product_revision":"82b94c0dd9a7c9385f5830431fc3389246854dfc","commit_message":"fix(blitz-shell): request redraw in complete_resume when animating (#1983)"},
-{"date":"2026-12-15T23:05:34Z","wpt_revision":"c154e12b6","product_revision":"d018df1032a447ee2fe201cfc98a386fc4c13a53","commit_message":"Place outside list markers on inline-start in RTL (#1939)"}
+{"date":"2026-12-15T23:05:34Z","wpt_revision":"c154e12b6","product_revision":"d018df1032a447ee2fe201cfc98a386fc4c13a53","commit_message":"Place outside list markers on inline-start in RTL (#1939)"},
+{"date":"2026-12-15T23:14:10Z","wpt_revision":"c154e12b6","product_revision":"8ae3d1793728a4b9d2a0fc0b3a7471354ff19565","commit_message":"Fix locale-sensitive casing in parley_web (#1988)"}
 ]}
