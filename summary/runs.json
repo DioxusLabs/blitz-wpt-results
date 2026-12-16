@@ -1522,5 +1522,6 @@
 {"date":"2026-12-16T16:13:06Z","wpt_revision":"c154e12b6","product_revision":"71a65f56326a8bba1270a6cbe5b3db1bb6411785","commit_message":"Expose standalone media query parser for reuse across device changes (#2004)"},
 {"date":"2026-12-16T18:06:05Z","wpt_revision":"c154e12b6","product_revision":"6349d51c600400baa7b2b3386bd376ffe9ee96e8","commit_message":"Support iframe link target navigation (#2008)"},
 {"date":"2026-12-16T18:44:40Z","wpt_revision":"c154e12b6","product_revision":"7cd42b7a1e9742f55c2fa0b29b48abce6e51a8dc","commit_message":"Upgrade to Taffy 0.17 (#2009)"},
-{"date":"2026-12-16T18:51:15Z","wpt_revision":"c154e12b6","product_revision":"b8d74e2896b681daf5a1ffff1d01654c6c034dd9","commit_message":"Include the activated submit input in form data (#2005)"}
+{"date":"2026-12-16T18:51:15Z","wpt_revision":"c154e12b6","product_revision":"b8d74e2896b681daf5a1ffff1d01654c6c034dd9","commit_message":"Include the activated submit input in form data (#2005)"},
+{"date":"2026-12-16T20:26:07Z","wpt_revision":"c154e12b6","product_revision":"78f69e64e7bb96caf4b869cee34a97822d1c8bd9","commit_message":"Dispatch cancelable selectstart before drag selection (#2010)"}
 ]}
