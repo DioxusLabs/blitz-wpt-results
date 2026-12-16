@@ -1513,5 +1513,6 @@
 {"date":"2026-12-15T23:05:34Z","wpt_revision":"c154e12b6","product_revision":"d018df1032a447ee2fe201cfc98a386fc4c13a53","commit_message":"Place outside list markers on inline-start in RTL (#1939)"},
 {"date":"2026-12-15T23:14:10Z","wpt_revision":"c154e12b6","product_revision":"8ae3d1793728a4b9d2a0fc0b3a7471354ff19565","commit_message":"Fix locale-sensitive casing in parley_web (#1988)"},
 {"date":"2026-12-16T00:05:08Z","wpt_revision":"c154e12b6","product_revision":"c10a4f11252306c3fc9836e29249df5832548226","commit_message":"Grid Lanes: wire display: grid-lanes and fit-tolerance to Taffy (#1132)"},
-{"date":"2026-12-16T01:40:27Z","wpt_revision":"c154e12b6","product_revision":"474017f97230036d001ebb238ec5fb1f07463098","commit_message":"Retry a line that starts with a float when its content doesn't fit (#1990)"}
+{"date":"2026-12-16T01:40:27Z","wpt_revision":"c154e12b6","product_revision":"474017f97230036d001ebb238ec5fb1f07463098","commit_message":"Retry a line that starts with a float when its content doesn't fit (#1990)"},
+{"date":"2026-12-16T02:15:30Z","wpt_revision":"c154e12b6","product_revision":"17d5644bb29331fa6bb0eb5b058d08c6aa204b15","commit_message":"Repin Taffy to latest main (#1991)"}
 ]}
