@@ -1519,5 +1519,6 @@
 {"date":"2026-12-16T03:09:15Z","wpt_revision":"c154e12b6","product_revision":"b0499f3213dbddde6dba3794c2f99a48496189c0","commit_message":"Hide text input caret over selection ranges (#1993)"},
 {"date":"2026-12-16T03:16:49Z","wpt_revision":"c154e12b6","product_revision":"65464e988936bcda2441eec9c28d488c793279eb","commit_message":"Mark trusted clipboard events as composed (#1974)"},
 {"date":"2026-12-16T15:28:15Z","wpt_revision":"c154e12b6","product_revision":"04b0679368b9aa586015bac7768e26bd6933ca16","commit_message":"Resolve getComputedStyle against generated ::before and ::after nodes (#2001)"},
-{"date":"2026-12-16T16:13:06Z","wpt_revision":"c154e12b6","product_revision":"71a65f56326a8bba1270a6cbe5b3db1bb6411785","commit_message":"Expose standalone media query parser for reuse across device changes (#2004)"}
+{"date":"2026-12-16T16:13:06Z","wpt_revision":"c154e12b6","product_revision":"71a65f56326a8bba1270a6cbe5b3db1bb6411785","commit_message":"Expose standalone media query parser for reuse across device changes (#2004)"},
+{"date":"2026-12-16T18:06:05Z","wpt_revision":"c154e12b6","product_revision":"6349d51c600400baa7b2b3386bd376ffe9ee96e8","commit_message":"Support iframe link target navigation (#2008)"}
 ]}
