@@ -1525,5 +1525,6 @@
 {"date":"2026-12-16T18:51:15Z","wpt_revision":"c154e12b6","product_revision":"b8d74e2896b681daf5a1ffff1d01654c6c034dd9","commit_message":"Include the activated submit input in form data (#2005)"},
 {"date":"2026-12-16T20:26:07Z","wpt_revision":"c154e12b6","product_revision":"78f69e64e7bb96caf4b869cee34a97822d1c8bd9","commit_message":"Dispatch cancelable selectstart before drag selection (#2010)"},
 {"date":"2026-12-16T22:43:35Z","wpt_revision":"c154e12b6","product_revision":"60c8df1514159e0a0879ff9bbdd1ab67214ef64d","commit_message":"Implement window focus and blur events (#2013)"},
-{"date":"2026-12-17T12:05:47Z","wpt_revision":"c154e12b6","product_revision":"462c3b76711e7e4c4b24e76757442c6d344edc05","commit_message":"fix(blitz-dom): account for viewport_scroll in element_from_point (#1996)"}
+{"date":"2026-12-17T12:05:47Z","wpt_revision":"c154e12b6","product_revision":"462c3b76711e7e4c4b24e76757442c6d344edc05","commit_message":"fix(blitz-dom): account for viewport_scroll in element_from_point (#1996)"},
+{"date":"2026-12-17T13:40:45Z","wpt_revision":"c154e12b6","product_revision":"69322f149431ad2ca5552fec0db0892b89ff9aac","commit_message":"Implement selectionchange events (#2011)"}
 ]}
