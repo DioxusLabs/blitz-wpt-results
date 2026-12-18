@@ -1527,5 +1527,6 @@
 {"date":"2026-12-16T22:43:35Z","wpt_revision":"c154e12b6","product_revision":"60c8df1514159e0a0879ff9bbdd1ab67214ef64d","commit_message":"Implement window focus and blur events (#2013)"},
 {"date":"2026-12-17T12:05:47Z","wpt_revision":"c154e12b6","product_revision":"462c3b76711e7e4c4b24e76757442c6d344edc05","commit_message":"fix(blitz-dom): account for viewport_scroll in element_from_point (#1996)"},
 {"date":"2026-12-17T13:40:45Z","wpt_revision":"c154e12b6","product_revision":"69322f149431ad2ca5552fec0db0892b89ff9aac","commit_message":"Implement selectionchange events (#2011)"},
-{"date":"2026-12-17T16:05:58Z","wpt_revision":"c154e12b6","product_revision":"898476dd0930980e22c5e3a977a334ffdda2637d","commit_message":"Implement image load and error events (#2021)"}
+{"date":"2026-12-17T16:05:58Z","wpt_revision":"c154e12b6","product_revision":"898476dd0930980e22c5e3a977a334ffdda2637d","commit_message":"Implement image load and error events (#2021)"},
+{"date":"2026-12-18T15:33:53Z","wpt_revision":"c154e12b6","product_revision":"f2d0943fc93e98fbc811769be1483d4f9812fa77","commit_message":"Honor CSS font-kerning in text shaping (#2030)"}
 ]}
