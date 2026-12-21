@@ -1530,5 +1530,6 @@
 {"date":"2026-12-17T16:05:58Z","wpt_revision":"c154e12b6","product_revision":"898476dd0930980e22c5e3a977a334ffdda2637d","commit_message":"Implement image load and error events (#2021)"},
 {"date":"2026-12-18T15:33:53Z","wpt_revision":"c154e12b6","product_revision":"f2d0943fc93e98fbc811769be1483d4f9812fa77","commit_message":"Honor CSS font-kerning in text shaping (#2030)"},
 {"date":"2026-12-18T18:46:21Z","wpt_revision":"c154e12b6","product_revision":"f2062883f201ee434245fd75564cfbe7f25a4a79","commit_message":"Don't scroll an inline root's own text twice (#2035)"},
-{"date":"2026-12-21T12:38:30Z","wpt_revision":"9eaea202c","product_revision":"7c24d0f33e288fa7ed81a801703a2d868cd6a98f","commit_message":"Bump WPT pin to 9eaea202 (wpt master 2026-12-21) (#2039)"}
+{"date":"2026-12-21T12:38:30Z","wpt_revision":"9eaea202c","product_revision":"7c24d0f33e288fa7ed81a801703a2d868cd6a98f","commit_message":"Bump WPT pin to 9eaea202 (wpt master 2026-12-21) (#2039)"},
+{"date":"2026-12-21T15:59:51Z","wpt_revision":"9eaea202c","product_revision":"aa50a7d7428e76d9c952575ff85b6744ef308427","commit_message":"Make winit an optional (default) feature of dioxus-native (#2044)"}
 ]}
