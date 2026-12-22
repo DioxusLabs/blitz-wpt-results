@@ -1532,5 +1532,6 @@
 {"date":"2026-12-18T18:46:21Z","wpt_revision":"c154e12b6","product_revision":"f2062883f201ee434245fd75564cfbe7f25a4a79","commit_message":"Don't scroll an inline root's own text twice (#2035)"},
 {"date":"2026-12-21T12:38:30Z","wpt_revision":"9eaea202c","product_revision":"7c24d0f33e288fa7ed81a801703a2d868cd6a98f","commit_message":"Bump WPT pin to 9eaea202 (wpt master 2026-12-21) (#2039)"},
 {"date":"2026-12-21T15:59:51Z","wpt_revision":"9eaea202c","product_revision":"aa50a7d7428e76d9c952575ff85b6744ef308427","commit_message":"Make winit an optional (default) feature of dioxus-native (#2044)"},
-{"date":"2026-12-22T11:14:32Z","wpt_revision":"9eaea202c","product_revision":"0e70ecc445e79afc951d321f925e6fdcef4ae064","commit_message":"Map image submit inputs to the AccessKit button role (#2041)"}
+{"date":"2026-12-22T11:14:32Z","wpt_revision":"9eaea202c","product_revision":"0e70ecc445e79afc951d321f925e6fdcef4ae064","commit_message":"Map image submit inputs to the AccessKit button role (#2041)"},
+{"date":"2026-12-22T14:33:08Z","wpt_revision":"9eaea202c","product_revision":"f6f1551563496a5eb3756b01fc168d95c8c05563","commit_message":"Move accesskit_xplat to its own repository (#2047)"}
 ]}
