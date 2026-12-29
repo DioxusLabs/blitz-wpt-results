@@ -1535,5 +1535,6 @@
 {"date":"2026-12-22T11:14:32Z","wpt_revision":"9eaea202c","product_revision":"0e70ecc445e79afc951d321f925e6fdcef4ae064","commit_message":"Map image submit inputs to the AccessKit button role (#2041)"},
 {"date":"2026-12-22T14:33:08Z","wpt_revision":"9eaea202c","product_revision":"f6f1551563496a5eb3756b01fc168d95c8c05563","commit_message":"Move accesskit_xplat to its own repository (#2047)"},
 {"date":"2026-12-29T15:30:14Z","wpt_revision":"afc95417e","product_revision":"b5badc593cf526c18ea008ce3f6e0b367a42ff98","commit_message":"Bump WPT pin to afc95417 (wpt master 2026-12-27) (#2092)"},
-{"date":"2026-12-29T15:39:00Z","wpt_revision":"afc95417e","product_revision":"ad60324fa5e138ed11e064c02bf4f87d68a3c6bf","commit_message":"Wire OS prefers-reduced-motion media query across traits, dom, and shell (#2074)"}
+{"date":"2026-12-29T15:39:00Z","wpt_revision":"afc95417e","product_revision":"ad60324fa5e138ed11e064c02bf4f87d68a3c6bf","commit_message":"Wire OS prefers-reduced-motion media query across traits, dom, and shell (#2074)"},
+{"date":"2026-12-29T15:43:55Z","wpt_revision":"afc95417e","product_revision":"fde3c70c4816c230d45ef98e9da3d041685d3272","commit_message":"Round custom widget paint sizes to the nearest device pixel (#2075)"}
 ]}
