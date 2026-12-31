@@ -1537,5 +1537,6 @@
 {"date":"2026-12-29T15:30:14Z","wpt_revision":"afc95417e","product_revision":"b5badc593cf526c18ea008ce3f6e0b367a42ff98","commit_message":"Bump WPT pin to afc95417 (wpt master 2026-12-27) (#2092)"},
 {"date":"2026-12-29T15:39:00Z","wpt_revision":"afc95417e","product_revision":"ad60324fa5e138ed11e064c02bf4f87d68a3c6bf","commit_message":"Wire OS prefers-reduced-motion media query across traits, dom, and shell (#2074)"},
 {"date":"2026-12-29T15:43:55Z","wpt_revision":"afc95417e","product_revision":"fde3c70c4816c230d45ef98e9da3d041685d3272","commit_message":"Round custom widget paint sizes to the nearest device pixel (#2075)"},
-{"date":"2026-12-29T16:02:47Z","wpt_revision":"afc95417e","product_revision":"b439e7440eabbc74e69a6ec311c3311ba12943ee","commit_message":"Floor a replaced element's box-sizing-adjusted sizes at zero (#2094)"}
+{"date":"2026-12-29T16:02:47Z","wpt_revision":"afc95417e","product_revision":"b439e7440eabbc74e69a6ec311c3311ba12943ee","commit_message":"Floor a replaced element's box-sizing-adjusted sizes at zero (#2094)"},
+{"date":"2026-12-31T01:02:19Z","wpt_revision":"afc95417e","product_revision":"1a9515a8da5579c4cd4e4ac13e8a50e33e9b752d","commit_message":"Report the IME cursor area for text inputs focussed before first layout (#843)"}
 ]}
