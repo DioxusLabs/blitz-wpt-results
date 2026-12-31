@@ -1540,5 +1540,6 @@
 {"date":"2026-12-29T16:02:47Z","wpt_revision":"afc95417e","product_revision":"b439e7440eabbc74e69a6ec311c3311ba12943ee","commit_message":"Floor a replaced element's box-sizing-adjusted sizes at zero (#2094)"},
 {"date":"2026-12-31T01:02:19Z","wpt_revision":"afc95417e","product_revision":"1a9515a8da5579c4cd4e4ac13e8a50e33e9b752d","commit_message":"Report the IME cursor area for text inputs focussed before first layout (#843)"},
 {"date":"2026-12-31T01:49:49Z","wpt_revision":"afc95417e","product_revision":"31556c15b20a7481a5623775d48e375c6ac08046","commit_message":"Tell the IME what kind of text an input accepts (#2100)"},
-{"date":"2026-12-31T02:00:05Z","wpt_revision":"afc95417e","product_revision":"c3884a04bf10a7b82f1dac3caf93c6f25c375681","commit_message":"Commit the IME composition when a text input loses focus (#2099)"}
+{"date":"2026-12-31T02:00:05Z","wpt_revision":"afc95417e","product_revision":"c3884a04bf10a7b82f1dac3caf93c6f25c375681","commit_message":"Commit the IME composition when a text input loses focus (#2099)"},
+{"date":"2026-12-31T15:10:58Z","wpt_revision":"afc95417e","product_revision":"d979d5de57334263d45ec5d0c6263bddbbd1f209","commit_message":"Discard stale grid info when a node stops being a grid container (#2103)"}
 ]}
