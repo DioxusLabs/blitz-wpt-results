@@ -1543,5 +1543,6 @@
 {"date":"2026-12-31T02:00:05Z","wpt_revision":"afc95417e","product_revision":"c3884a04bf10a7b82f1dac3caf93c6f25c375681","commit_message":"Commit the IME composition when a text input loses focus (#2099)"},
 {"date":"2026-12-31T15:10:58Z","wpt_revision":"afc95417e","product_revision":"d979d5de57334263d45ec5d0c6263bddbbd1f209","commit_message":"Discard stale grid info when a node stops being a grid container (#2103)"},
 {"date":"2027-01-01T12:25:04Z","wpt_revision":"afc95417e","product_revision":"8ac1c597546187440ef0ba7b1729ca59e5220f9b","commit_message":"Upgrade Stylo to 0.27 (#2105)"},
-{"date":"2027-01-01T23:48:41Z","wpt_revision":"afc95417e","product_revision":"06025c49c4d36304c738b2395a40cf4ef40299a9","commit_message":"blitz-paint: paint nothing for image data with no pixel buffer"}
+{"date":"2027-01-01T23:48:41Z","wpt_revision":"afc95417e","product_revision":"06025c49c4d36304c738b2395a40cf4ef40299a9","commit_message":"blitz-paint: paint nothing for image data with no pixel buffer"},
+{"date":"2027-01-02T12:36:00Z","wpt_revision":"afc95417e","product_revision":"2d8d5e92ba757e668da3582489ce12a5b65b49ae","commit_message":"Move Boa to the revision formal-web uses (#2107)"}
 ]}
