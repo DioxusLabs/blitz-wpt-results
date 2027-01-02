@@ -1549,5 +1549,6 @@
 {"date":"2027-01-02T14:59:28Z","wpt_revision":"afc95417e","product_revision":"e89620ef4561cbd11c91b1f29bc1de0c95814d3e","commit_message":"blitz-dom: drop unpinned detached nodes when the mutator is dropped (#2116)"},
 {"date":"2027-01-02T15:36:54Z","wpt_revision":"afc95417e","product_revision":"a55742e4a7e7bcfb3091df6cdeb81dd771fdc350","commit_message":"blitz-vibey-script: hold listeners and side objects on traced node wrappers (#2117)"},
 {"date":"2027-01-02T15:41:30Z","wpt_revision":"afc95417e","product_revision":"9c68a5d85f3d2c8ba59d20d6e13a661abb92598a","commit_message":"blitz-vibey-script: let the GC reclaim removed nodes (#2119)"},
-{"date":"2027-01-02T17:24:41Z","wpt_revision":"afc95417e","product_revision":"1fec36feffff0965d869f7d38592899649285dc7","commit_message":"Use FxHashSet for sets of NodeIds (#2121)"}
+{"date":"2027-01-02T17:24:41Z","wpt_revision":"afc95417e","product_revision":"1fec36feffff0965d869f7d38592899649285dc7","commit_message":"Use FxHashSet for sets of NodeIds (#2121)"},
+{"date":"2027-01-02T17:58:39Z","wpt_revision":"afc95417e","product_revision":"dbc61accc8362d8f43644deecd8128d54a0e6ccd","commit_message":"Use FxHash for small-key maps and sets (#2129)"}
 ]}
