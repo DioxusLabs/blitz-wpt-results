@@ -1550,5 +1550,6 @@
 {"date":"2027-01-02T15:36:54Z","wpt_revision":"afc95417e","product_revision":"a55742e4a7e7bcfb3091df6cdeb81dd771fdc350","commit_message":"blitz-vibey-script: hold listeners and side objects on traced node wrappers (#2117)"},
 {"date":"2027-01-02T15:41:30Z","wpt_revision":"afc95417e","product_revision":"9c68a5d85f3d2c8ba59d20d6e13a661abb92598a","commit_message":"blitz-vibey-script: let the GC reclaim removed nodes (#2119)"},
 {"date":"2027-01-02T17:24:41Z","wpt_revision":"afc95417e","product_revision":"1fec36feffff0965d869f7d38592899649285dc7","commit_message":"Use FxHashSet for sets of NodeIds (#2121)"},
-{"date":"2027-01-02T17:58:39Z","wpt_revision":"afc95417e","product_revision":"dbc61accc8362d8f43644deecd8128d54a0e6ccd","commit_message":"Use FxHash for small-key maps and sets (#2129)"}
+{"date":"2027-01-02T17:58:39Z","wpt_revision":"afc95417e","product_revision":"dbc61accc8362d8f43644deecd8128d54a0e6ccd","commit_message":"Use FxHash for small-key maps and sets (#2129)"},
+{"date":"2027-01-02T18:27:26Z","wpt_revision":"afc95417e","product_revision":"7346d362f0674a16c67a024f16b37dcc0fc3986e","commit_message":"Keep attribute name case on non-HTML elements in script attribute methods (#2130)"}
 ]}
