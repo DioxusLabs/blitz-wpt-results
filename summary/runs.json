@@ -1557,5 +1557,6 @@
 {"date":"2027-01-02T18:57:57Z","wpt_revision":"afc95417e","product_revision":"16de6937b5afc67b890b70fa355deb8fe4c7c61b","commit_message":"blitz-vibey-script: hide internal helpers from page scripts (#2133)"},
 {"date":"2027-01-02T19:36:10Z","wpt_revision":"afc95417e","product_revision":"51340c836e419f3bdd3b91b7abff1e0847e5b1cc","commit_message":"blitz-vibey-script: add namespaced attribute methods (#2138)"},
 {"date":"2027-01-02T19:41:30Z","wpt_revision":"afc95417e","product_revision":"3573c8e6bfb9334fbc3b24e42541b86425f7e1a1","commit_message":"blitz-vibey-script: add ResizeObserver (#2125)"},
-{"date":"2027-01-02T19:57:19Z","wpt_revision":"afc95417e","product_revision":"b3cab107dff740b7ed5e1c44d481241cc440d9b5","commit_message":"blitz-vibey-script: give each element its own interface (#2139)"}
+{"date":"2027-01-02T19:57:19Z","wpt_revision":"afc95417e","product_revision":"b3cab107dff740b7ed5e1c44d481241cc440d9b5","commit_message":"blitz-vibey-script: give each element its own interface (#2139)"},
+{"date":"2027-01-02T20:14:38Z","wpt_revision":"afc95417e","product_revision":"17ee71134db278c8acf60a4215a89770a48df64f","commit_message":"blitz-vibey-script: run timers, events and scripts as tasks with their own microtasks (#2141)"}
 ]}
