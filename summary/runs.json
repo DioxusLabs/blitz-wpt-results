@@ -1558,5 +1558,6 @@
 {"date":"2027-01-02T19:36:10Z","wpt_revision":"afc95417e","product_revision":"51340c836e419f3bdd3b91b7abff1e0847e5b1cc","commit_message":"blitz-vibey-script: add namespaced attribute methods (#2138)"},
 {"date":"2027-01-02T19:41:30Z","wpt_revision":"afc95417e","product_revision":"3573c8e6bfb9334fbc3b24e42541b86425f7e1a1","commit_message":"blitz-vibey-script: add ResizeObserver (#2125)"},
 {"date":"2027-01-02T19:57:19Z","wpt_revision":"afc95417e","product_revision":"b3cab107dff740b7ed5e1c44d481241cc440d9b5","commit_message":"blitz-vibey-script: give each element its own interface (#2139)"},
-{"date":"2027-01-02T20:14:38Z","wpt_revision":"afc95417e","product_revision":"17ee71134db278c8acf60a4215a89770a48df64f","commit_message":"blitz-vibey-script: run timers, events and scripts as tasks with their own microtasks (#2141)"}
+{"date":"2027-01-02T20:14:38Z","wpt_revision":"afc95417e","product_revision":"17ee71134db278c8acf60a4215a89770a48df64f","commit_message":"blitz-vibey-script: run timers, events and scripts as tasks with their own microtasks (#2141)"},
+{"date":"2027-01-02T20:32:08Z","wpt_revision":"afc95417e","product_revision":"48e74c17d87053c676a742f507b92b2d75e56b40","commit_message":"Cancel stalled blitz-net requests as soon as their AbortSignal is aborted (#2144)"}
 ]}
