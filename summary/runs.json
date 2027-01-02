@@ -1547,5 +1547,6 @@
 {"date":"2027-01-02T12:36:00Z","wpt_revision":"afc95417e","product_revision":"2d8d5e92ba757e668da3582489ce12a5b65b49ae","commit_message":"Move Boa to the revision formal-web uses (#2107)"},
 {"date":"2027-01-02T13:40:07Z","wpt_revision":"afc95417e","product_revision":"ed2e7c4bef586dce6cd81cead5491f9bc7238d7b","commit_message":"blitz-dom: choose resolve stages from the document-wide damage union (#2113)"},
 {"date":"2027-01-02T14:59:28Z","wpt_revision":"afc95417e","product_revision":"e89620ef4561cbd11c91b1f29bc1de0c95814d3e","commit_message":"blitz-dom: drop unpinned detached nodes when the mutator is dropped (#2116)"},
-{"date":"2027-01-02T15:36:54Z","wpt_revision":"afc95417e","product_revision":"a55742e4a7e7bcfb3091df6cdeb81dd771fdc350","commit_message":"blitz-vibey-script: hold listeners and side objects on traced node wrappers (#2117)"}
+{"date":"2027-01-02T15:36:54Z","wpt_revision":"afc95417e","product_revision":"a55742e4a7e7bcfb3091df6cdeb81dd771fdc350","commit_message":"blitz-vibey-script: hold listeners and side objects on traced node wrappers (#2117)"},
+{"date":"2027-01-02T15:41:30Z","wpt_revision":"afc95417e","product_revision":"9c68a5d85f3d2c8ba59d20d6e13a661abb92598a","commit_message":"blitz-vibey-script: let the GC reclaim removed nodes (#2119)"}
 ]}
