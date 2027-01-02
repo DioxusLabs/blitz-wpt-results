@@ -1552,5 +1552,6 @@
 {"date":"2027-01-02T17:24:41Z","wpt_revision":"afc95417e","product_revision":"1fec36feffff0965d869f7d38592899649285dc7","commit_message":"Use FxHashSet for sets of NodeIds (#2121)"},
 {"date":"2027-01-02T17:58:39Z","wpt_revision":"afc95417e","product_revision":"dbc61accc8362d8f43644deecd8128d54a0e6ccd","commit_message":"Use FxHash for small-key maps and sets (#2129)"},
 {"date":"2027-01-02T18:27:26Z","wpt_revision":"afc95417e","product_revision":"7346d362f0674a16c67a024f16b37dcc0fc3986e","commit_message":"Keep attribute name case on non-HTML elements in script attribute methods (#2130)"},
-{"date":"2027-01-02T18:43:06Z","wpt_revision":"afc95417e","product_revision":"4d9d3d988566d0dd2d677f72dcd8507bc6aef748","commit_message":"blitz-vibey-script: validate tree mutations (#2131)"}
+{"date":"2027-01-02T18:43:06Z","wpt_revision":"afc95417e","product_revision":"4d9d3d988566d0dd2d677f72dcd8507bc6aef748","commit_message":"blitz-vibey-script: validate tree mutations (#2131)"},
+{"date":"2027-01-02T18:57:45Z","wpt_revision":"afc95417e","product_revision":"acd2b50a16b0fd7112d748cd51b90d3dc4c7ab36","commit_message":"Add Document::needs_poll_at, and poll at that deadline in blitz-shell (#2134)"}
 ]}
