@@ -1554,5 +1554,6 @@
 {"date":"2027-01-02T18:27:26Z","wpt_revision":"afc95417e","product_revision":"7346d362f0674a16c67a024f16b37dcc0fc3986e","commit_message":"Keep attribute name case on non-HTML elements in script attribute methods (#2130)"},
 {"date":"2027-01-02T18:43:06Z","wpt_revision":"afc95417e","product_revision":"4d9d3d988566d0dd2d677f72dcd8507bc6aef748","commit_message":"blitz-vibey-script: validate tree mutations (#2131)"},
 {"date":"2027-01-02T18:57:45Z","wpt_revision":"afc95417e","product_revision":"acd2b50a16b0fd7112d748cd51b90d3dc4c7ab36","commit_message":"Add Document::needs_poll_at, and poll at that deadline in blitz-shell (#2134)"},
-{"date":"2027-01-02T18:57:57Z","wpt_revision":"afc95417e","product_revision":"16de6937b5afc67b890b70fa355deb8fe4c7c61b","commit_message":"blitz-vibey-script: hide internal helpers from page scripts (#2133)"}
+{"date":"2027-01-02T18:57:57Z","wpt_revision":"afc95417e","product_revision":"16de6937b5afc67b890b70fa355deb8fe4c7c61b","commit_message":"blitz-vibey-script: hide internal helpers from page scripts (#2133)"},
+{"date":"2027-01-02T19:36:10Z","wpt_revision":"afc95417e","product_revision":"51340c836e419f3bdd3b91b7abff1e0847e5b1cc","commit_message":"blitz-vibey-script: add namespaced attribute methods (#2138)"}
 ]}
